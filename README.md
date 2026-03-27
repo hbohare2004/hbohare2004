@@ -1,6 +1,6 @@
 <!-- ================= HEADER ================= -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=500&color=4FC3F7&center=true&vCenter=true&width=600&lines=Hey+👋,+I'm+Harshvardhan+Bohare;Full+Stack+Developer;Java+%7C+React+%7C+Next.js;Building+Impactful+Web+Experiences" alt="Typing SVG" />
+  Hi 👋, I'm <span style="color:#4FC3F7;">Harshvardhan Bohare</span>
 </h1>
 
 <h3 align="center">
@@ -17,12 +17,12 @@
 ## 🧠 About Me
 
 🚀 I’m a passionate **Computer Science student** who loves building scalable, user-friendly web applications.  
-💡 I focus on writing clean code, solving real-world problems, and creating impactful digital experiences.
+💡 I focus on clean code, real-world problem solving, and impactful digital products.
 
-- 🌱 Currently exploring **Next.js & Advanced Backend Architectures**
+- 🌱 Currently exploring **Next.js & Advanced Backend Systems**
 - 💻 Skilled in **Java, React, Node.js, and Full Stack Development**
-- 🧩 Strong interest in **System Design & Real-time Applications**
-- 🎯 Goal: Become a **Top Software Engineer & Product Builder**
+- 🧩 Interested in **System Design & Real-time Applications**
+- 🎯 Goal: Become a **Top Software Engineer**
 
 📫 Reach me at: **harshbohare2004@gmail.com**  
 📄 [View Resume](https://drive.google.com/file/d/1gQcUzsSzhxSeuklRkHMV0wiWCTHBTrbJ/view?usp=drive_link)
@@ -61,45 +61,23 @@
 <!-- ================= PROJECTS ================= -->
 ## 🚀 Featured Projects
 
-| 🚀 Project | 💻 Tech Stack | 🔗 Links |
-|-----------|--------------|---------|
-| **Real-time Chat App** | WebSockets, React, Node.js | [Live](#) • [Code](#) |
-| **Healthcare System** | Java, Spring Boot, MySQL | [Live](#) • [Code](#) |
-| **Online Quiz Platform** | Next.js, MongoDB | [Live](#) • [Code](#) |
-| **Carbon Tracker** | React, Express, PostgreSQL | [Live](#) • [Code](#) |
+### 🏡 Airbnb Clone
+- 🌐 Live: https://airbnd-b8zk.onrender.com/listings  
+- ⚙️ Built with full-stack architecture (listings, dynamic UI, backend integration)
 
 ---
 
-<!-- ================= STATS ================= -->
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=hbohare2004&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=4FC3F7&icon_color=4FC3F7&text_color=ffffff&count_private=true"/>
-  
-  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=hbohare2004&hide_border=true&background=0B0F19&ring=4FC3F7&fire=4FC3F7&currStreakLabel=4FC3F7&sideNums=ffffff"/>
-</div>
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hbohare2004&layout=compact&hide_border=true&bg_color=0B0F19&title_color=4FC3F7&text_color=ffffff"/>
-</div>
+### 🏠 Real Estate Website
+- 🌐 Live: https://real-estateone.netlify.app/  
+- ⚛️ Built using **React**
+- 💡 Clean UI with responsive design for property browsing
 
 ---
 
-<!-- ================= LEETCODE ================= -->
-## 🧩 LeetCode Progress
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/harshbohare007?theme=dark&font=Karla&ext=heatmap" />
-</p>
-
----
-
-<!-- ================= ACTIVITY ================= -->
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hbohare2004&bg_color=0B0F19&color=4FC3F7&line=00BFFF&point=FFFFFF&area=true&hide_border=true"/>
-</p>
+### 🚀 RAG Innovations Website
+- 🌐 Live: https://www.raginnovations.com/  
+- 🏢 Startup website showcasing products, vision, and impact
+- 🎨 Focus on UI/UX + professional branding
 
 ---
 
